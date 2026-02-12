@@ -47,7 +47,8 @@ Easy to understand and extend for future enhancements
 
 👩‍💻 Author
 
-Ushudha Sanwa
+Ushudha Sanwa Limbu
+
 📧 Email: ushudhasanwa@gmail.com
 
 🔗 LinkedIn: [www.linkedin.com/in/ushudha-sanwa-limbu-8ba84826a](https://www.linkedin.com/in/ushudha-sanwa-limbu-8ba84826a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
